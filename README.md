@@ -2,7 +2,6 @@
 
 I'm a computer science student interested in systems programming, game development, and networking.
 
----
 
 ## Current Interests
 
@@ -14,7 +13,6 @@ I'm a computer science student interested in systems programming, game developme
 - Linux environments
 - Reverse engineering / modding
 
----
 
 ## Technologies
 
@@ -38,7 +36,6 @@ I'm a computer science student interested in systems programming, game developme
 - REST APIs
 - Network configuration
 
----
 
 ## Projects
 
@@ -53,7 +50,6 @@ Technologies used:
 - SQLite
 - Jakarta Persistence API
 
----
 
 ## Currently Learning
 
