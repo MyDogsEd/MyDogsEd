@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm James 👋
 
-<!--
-**MyDogsEd/MyDogsEd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student interested in systems programming, game development, and networking.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Interests
+
+- Game development
+- Low-level programming
+- Networking
+- Language & compiler design
+- Backend systems
+- Linux environments
+- Reverse engineering / modding
+
+---
+
+## Technologies
+
+### Languages
+
+- C
+- C++
+- Java
+- TypeScript
+- JavaScript
+- Python
+- GDScript
+
+### Tools & Frameworks
+
+- Godot Engine
+- Node.js / Express
+- Git
+- Linux
+- JetBrains IDEs
+- REST APIs
+- Network configuration
+
+---
+
+## Projects
+
+### sol-lexical-analyzer
+
+A Discord bot written in Java that performs word analysis and stores / retrieves quotes.
+
+Technologies used:
+
+- Java
+- Discord REST API
+- SQLite
+- Jakarta Persistence API
+
+---
+
+## Currently Learning
+
+- Computer systems
+- Language & compiler design
+- Game engine architecture
+- Networking fundamentals
